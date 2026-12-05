@@ -1,0 +1,38 @@
+<resources>
+    <style name="Base.Theme.Homework2" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/win_arena_purple</item>
+        <item name="android:windowBackground">@color/win_arena_dark</item>
+        <item name="android:statusBarColor">@color/win_arena_dark</item>
+        <item name="android:navigationBarColor">@color/win_arena_surface</item>
+    </style>
+
+    <style name="Theme.Homework2" parent="Base.Theme.Homework2" />
+
+    <style name="WinArenaButton" parent="Widget.Material3.Button">
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="shapeAppearanceOverlay">@style/RoundedButton</item>
+        <item name="backgroundTint">@color/win_arena_purple</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:letterSpacing">0.02</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+
+    <style name="RoundedButton" parent="">
+        <item name="cornerSize">16dp</item>
+    </style>
+
+    <style name="WinArenaTextField" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/win_arena_purple</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxStrokeWidthFocused">2dp</item>
+        <item name="boxBackgroundColor">@color/win_arena_surface</item>
+        <item name="hintTextColor">@color/win_arena_gray</item>
+        <item name="boxCornerRadiusTopStart">16dp</item>
+        <item name="boxCornerRadiusTopEnd">16dp</item>
+        <item name="boxCornerRadiusBottomStart">16dp</item>
+        <item name="boxCornerRadiusBottomEnd">16dp</item>
+        <item name="android:textColorHint">@color/win_arena_gray</item>
+    </style>
+</resources>

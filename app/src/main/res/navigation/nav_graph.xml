@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.homework2.ui.fragments.auth.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_forgotPasswordFragment"
+            app:destination="@id/forgotPasswordFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_loginErrorFragment"
+            app:destination="@id/loginErrorFragment" />
+        <action
+            android:id="@+id/action_loginFragment_to_emailValidationFragment"
+            app:destination="@id/emailValidationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/forgotPasswordFragment"
+        android:name="com.example.homework2.ui.fragments.auth.ForgotPasswordFragment"
+        android:label="Forgot Password"
+        tools:layout="@layout/fragment_forgot_password">
+        <action
+            android:id="@+id/action_forgotPasswordFragment_to_emailSentFragment"
+            app:destination="@id/emailSentFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/emailSentFragment"
+        android:name="com.example.homework2.ui.fragments.auth.EmailSentFragment"
+        android:label="Email Sent"
+        tools:layout="@layout/fragment_email_sent">
+        <action
+            android:id="@+id/action_emailSentFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/emailValidationFragment"
+        android:name="com.example.homework2.ui.fragments.auth.EmailValidationFragment"
+        android:label="Email Validation"
+        tools:layout="@layout/fragment_email_validation">
+        <action
+            android:id="@+id/action_emailValidationFragment_to_homeFragment"
+            app:destination="@id/homeFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/loginErrorFragment"
+        android:name="com.example.homework2.ui.fragments.auth.LoginErrorFragment"
+        android:label="Login Error"
+        tools:layout="@layout/fragment_login_error" />
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.homework2.ui.fragments.main.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFragment_to_startKycFragment"
+            app:destination="@id/startKycFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/betsFragment"
+        android:name="com.example.homework2.ui.fragments.main.PlaceholderFragment"
+        android:label="Bets" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.homework2.ui.fragments.main.PlaceholderFragment"
+        android:label="Profile" />
+
+    <fragment
+        android:id="@+id/moreFragment"
+        android:name="com.example.homework2.ui.fragments.main.MoreFragment"
+        android:label="More"
+        tools:layout="@layout/fragment_more">
+        <action
+            android:id="@+id/action_moreFragment_to_startKycFragment"
+            app:destination="@id/startKycFragment" />
+        <action
+            android:id="@+id/action_moreFragment_to_verificationStatusFragment"
+            app:destination="@id/verificationStatusFragment" />
+        <action
+            android:id="@+id/action_moreFragment_to_logoutFragment"
+            app:destination="@id/logoutFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/logoutFragment"
+        android:name="com.example.homework2.ui.fragments.main.LogoutFragment"
+        android:label="Logout"
+        tools:layout="@layout/fragment_logout">
+        <action
+            android:id="@+id/action_logoutFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpTo="@id/nav_graph"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/startKycFragment"
+        android:name="com.example.homework2.ui.fragments.kyc.StartKycFragment"
+        android:label="Start KYC"
+        tools:layout="@layout/fragment_start_kyc">
+        <action
+            android:id="@+id/action_startKycFragment_to_uploadIdFragment"
+            app:destination="@id/uploadIdFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/uploadIdFragment"
+        android:name="com.example.homework2.ui.fragments.kyc.UploadIdFragment"
+        android:label="Upload ID"
+        tools:layout="@layout/fragment_upload_id">
+        <action
+            android:id="@+id/action_uploadIdFragment_to_proofOfAddressFragment"
+            app:destination="@id/proofOfAddressFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/proofOfAddressFragment"
+        android:name="com.example.homework2.ui.fragments.kyc.ProofOfAddressFragment"
+        android:label="Proof of Address"
+        tools:layout="@layout/fragment_proof_of_address">
+        <action
+            android:id="@+id/action_proofOfAddressFragment_to_documentsSentFragment"
+            app:destination="@id/documentsSentFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/documentsSentFragment"
+        android:name="com.example.homework2.ui.fragments.kyc.DocumentsSentFragment"
+        android:label="Documents Sent"
+        tools:layout="@layout/fragment_documents_sent">
+        <action
+            android:id="@+id/action_documentsSentFragment_to_verificationStatusFragment"
+            app:destination="@id/verificationStatusFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/verificationStatusFragment"
+        android:name="com.example.homework2.ui.fragments.kyc.VerificationStatusFragment"
+        android:label="Verification Status"
+        tools:layout="@layout/fragment_verification_status" />
+
+</navigation>
